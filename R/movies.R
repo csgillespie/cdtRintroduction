@@ -1,15 +1,15 @@
 #' Movie information and user ratings from IMDB.com.
-#' 
-#' The internet movie database, \url{http://imdb.com/}, is a 
-#' website devoted to collecting movie data supplied by 
-#' studios and fans. 
-#' 
-#' It claims to be the biggest movie database on the web 
-#' and is run by  amazon.  More about information 
-#' \url{imdb.com }can be found online,
-#' \url{http://imdb.com/help/show_leaf?about}, including 
+#'
+#' The internet movie database, <http://imdb.com/>, is a
+#' website devoted to collecting movie data supplied by
+#' studios and fans.
+#'
+#' It claims to be the biggest movie database on the web
+#' and is run by  amazon.  More about information
+#' <imdb.com >can be found online,
+#' <http://imdb.com/help/show_leaf?about>, including
 #' information about the data collection process,
-#' \url{http://imdb.com/help/show_leaf?infosource}.
+#' <http://imdb.com/help/show_leaf?infosource>.
 #' @name movies
 #' @docType data
 #' @usage data(movies)
@@ -25,10 +25,10 @@
 #' \item{r1-10.}{Multiplying by ten gives percentile (to nearest 10\%) of users who rated this movie a 1.}
 #' \item{mpaa.}{MPAA rating.}
 #' \item{action, animation, comedy, drama, documentary, romance, short.}{Binary variables representing if movie was classified as belonging to that genre.}}
-#'@references Credit: This data set was initially constructed by 
-#' Hadley Wickham at \url{http://had.co.nz/data/movies}
+#'@references Credit: This data set was initially constructed by
+#' Hadley Wickham at <http://had.co.nz/data/movies>
 #' @aliases Budget Length movies sub_movies
-#'@keywords datasets
+#' @keywords datasets
 #' @examples
 #' data(movies)
 NULL

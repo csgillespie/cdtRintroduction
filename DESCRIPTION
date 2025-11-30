@@ -1,18 +1,14 @@
-Package: cdtRintroduction
 Type: Package
+Package: cdtRintroduction
 Title: cdtRintroduction
-Version: 0.12.3
-Date: 2014-09-19
-Authors@R: c(person("Sarah", "Heaps", role = c("aut", "cre"),
-	email = "sarah.heaps@ncl.ac.uk"))
-Author: Sarah Heaps
-Maintainer: Sarah Heaps <sarah.heaps@ncl.ac.uk>
-Description: A package for Newcastle University's CDT
-	in Cloud Computing for Big Data
-URL: http://teaching.ncl.ac.uk/ccfbd-cdt/
+Version: 1.0.0
+Date: 2025-11-30
+Authors@R:
+    person("Colin", "Gillespie", , "csgillespie@gmail.com", role = c("aut", "cre"))
+Description: A package for NCL's introduction to R package.
 License: GPL-3 | GPL-2
-Depends: R (>= 3.0)
-Collate: 'Get.R' 'GetDataFrame.R' 'movies.R'
-	'cdtRintroduction-package.R'
-
-
+URL: https://github.com/csgillespie/cdtRintroduction
+Depends:
+    R (>= 4.0)
+Encoding: UTF-8
+RoxygenNote: 7.3.3
